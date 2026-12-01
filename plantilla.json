@@ -1,7 +1,7 @@
 {
   "titulo": "Título que verá arriba",
   "bloques": [
-    { "tipo": "texto", "texto": "Texto normal. Puedes hacer saltos de línea con \n" },
+    { "tipo": "texto", "texto": "Texto normal. Saltos de línea con \n" },
     { "tipo": "texto", "estilo": "carta", "texto": "Texto con letra de carta" },
     { "tipo": "imagen", "src": "fotos/05.jpg", "pie": "Pie de foto (opcional)" },
     { "tipo": "cita", "cuando": "Sábado 13, 20:30", "donde": "Es sorpresa 🤫", "ropa": "Ve abrigada", "pista": "Pista opcional" },
@@ -10,6 +10,19 @@
     { "tipo": "video", "src": "fotos/video.mp4" },
     { "tipo": "audio", "src": "fotos/nota-de-voz.m4a" },
     { "tipo": "enlace", "url": "https://...", "texto": "Texto del botón" },
-    { "tipo": "firma", "texto": "Jon" }
+    { "tipo": "firma", "texto": "Jon" },
+
+    { "tipo": "revelar", "titulo": "Cosas que me encantan de ti", "items": ["Una", "Otra", "Y otra más"] },
+    { "tipo": "vale", "texto": "Un masaje de 20 minutos", "condiciones": "Válido hasta el 31 de enero", "mensaje": "Opcional: texto que se manda por WhatsApp al canjear" },
+    { "tipo": "reto", "texto": "Mándame una foto de lo más navideño que veas hoy", "mensaje": "Opcional: texto del WhatsApp" },
+    { "tipo": "candado", "pregunta": "¿Dónde fue nuestra primera cita?", "respuestas": ["respuesta", "otra forma de escribirla"], "pista": "Opcional, sale al segundo fallo",
+      "bloques": [ { "tipo": "texto", "texto": "Esto solo se ve si acierta. Aquí dentro vale cualquier bloque." } ] },
+    { "tipo": "sobre", "remite": "Para Anne", "bloques": [
+      { "tipo": "texto", "estilo": "carta", "texto": "La carta que sale del sobre. Cualquier bloque vale." },
+      { "tipo": "firma", "texto": "Jon" } ] },
+    { "tipo": "rasca", "src": "fotos/rasca.jpg" },
+    { "tipo": "rasca", "texto": "O un texto escondido" },
+    { "tipo": "comparar", "antes": "fotos/antes.jpg", "despues": "fotos/ahora.jpg", "etiquetas": ["2022", "2026"], "proporcion": "4 / 5" },
+    { "tipo": "puzzle", "src": "fotos/puzzle.jpg", "tamano": 5, "mensaje": "Texto al completarlo" }
   ]
 }

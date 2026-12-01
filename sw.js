@@ -1,6 +1,6 @@
 // Service worker "red primero": siempre intenta traer lo último;
 // solo usa la copia guardada si no hay conexión. Así nunca se queda con contenido viejo.
-const CACHE = "adviento-v1";
+const CACHE = "adviento-v2";
 const BASE = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "icons/icon-180.png", "icons/icon-192.png"];
 
 self.addEventListener("install", e => {

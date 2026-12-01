@@ -18,22 +18,25 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="nieve" aria-hidden="true"></div>
+  <div class="nieve" id="nieve" aria-hidden="true"></div>
+  <div class="guirnalda" id="guirnalda" aria-hidden="true">
+    <svg viewBox="0 0 100 24" preserveAspectRatio="none"><path id="cable" fill="none" stroke="#7a5a3a" stroke-width=".35" vector-effect="non-scaling-stroke"/></svg>
+  </div>
 
   <header class="cabecera">
-    <p class="estrella" aria-hidden="true">✦</p>
+    <div class="adorno" aria-hidden="true"><span class="ramita"></span><span class="estrella">✦</span><span class="ramita der"></span></div>
     <h1>El adviento de Anne</h1>
-    <p class="subtitulo">Una puerta cada mañana, a las 7:00</p>
+    <p class="subtitulo">Una puerta cada mañana</p>
   </header>
 
   <main>
-    <p class="estado" id="estado"></p>
+    <div class="cuenta" id="cuenta" aria-live="polite"></div>
     <section class="rejilla" id="rejilla" aria-label="Puertas del calendario"></section>
   </main>
 
   <footer class="pie">Hecho a mano con cariño · Navidad 2026</footer>
 
-  <dialog class="modal" id="modal">
+  <dialog class="modal" id="modal" aria-label="Contenido del día">
     <article class="tarjeta">
       <button class="cerrar" id="cerrar" aria-label="Cerrar">×</button>
       <p class="tarjeta-dia" id="tarjeta-dia"></p>
