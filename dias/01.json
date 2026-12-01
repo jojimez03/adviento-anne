@@ -1,0 +1,34 @@
+{
+  "titulo": "Bienvenida a tu adviento",
+  "bloques": [
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Anne:"
+    },
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Este año he querido hacerte un regalo que no se abre de golpe, sino poco a poco. Esto es tu calendario de adviento, y lo he hecho yo para ti."
+    },
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Funciona así: cada mañana a las 7:00 se desbloquea una puerta nueva. No hay trampa posible, así que no intentes adelantarte 😉 Detrás de cada una puede haber cualquier cosa: una carta, una foto nuestra, una canción, un recuerdo… o una cita sorpresa para la que tendrás que estar libre."
+    },
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "La última puerta es la del 25. Esa es especial."
+    },
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Así que ya sabes: hasta Navidad, cada mañana empieza conmigo."
+    },
+    {
+      "tipo": "firma",
+      "texto": "Te quiero, Jon"
+    }
+  ]
+}

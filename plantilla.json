@@ -1,0 +1,15 @@
+{
+  "titulo": "Título que verá arriba",
+  "bloques": [
+    { "tipo": "texto", "texto": "Texto normal. Puedes hacer saltos de línea con \n" },
+    { "tipo": "texto", "estilo": "carta", "texto": "Texto con letra de carta" },
+    { "tipo": "imagen", "src": "fotos/05.jpg", "pie": "Pie de foto (opcional)" },
+    { "tipo": "cita", "cuando": "Sábado 13, 20:30", "donde": "Es sorpresa 🤫", "ropa": "Ve abrigada", "pista": "Pista opcional" },
+    { "tipo": "spotify", "url": "https://open.spotify.com/track/XXXXXXXX" },
+    { "tipo": "youtube", "url": "https://youtu.be/XXXXXXXXXXX" },
+    { "tipo": "video", "src": "fotos/video.mp4" },
+    { "tipo": "audio", "src": "fotos/nota-de-voz.m4a" },
+    { "tipo": "enlace", "url": "https://...", "texto": "Texto del botón" },
+    { "tipo": "firma", "texto": "Jon" }
+  ]
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>El adviento de Anne</title>
+  <meta name="theme-color" content="#f7d6df">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Adviento">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="nieve" aria-hidden="true"></div>
+
+  <header class="cabecera">
+    <p class="estrella" aria-hidden="true">✦</p>
+    <h1>El adviento de Anne</h1>
+    <p class="subtitulo">Una puerta cada mañana, a las 7:00</p>
+  </header>
+
+  <main>
+    <p class="estado" id="estado"></p>
+    <section class="rejilla" id="rejilla" aria-label="Puertas del calendario"></section>
+  </main>
+
+  <footer class="pie">Hecho a mano con cariño · Navidad 2026</footer>
+
+  <dialog class="modal" id="modal">
+    <article class="tarjeta">
+      <button class="cerrar" id="cerrar" aria-label="Cerrar">×</button>
+      <p class="tarjeta-dia" id="tarjeta-dia"></p>
+      <h2 class="tarjeta-titulo" id="tarjeta-titulo"></h2>
+      <div class="tarjeta-cuerpo" id="tarjeta-cuerpo"></div>
+    </article>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
