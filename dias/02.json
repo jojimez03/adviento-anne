@@ -1,0 +1,21 @@
+{
+  "titulo": "10 cosas que me encantan de ti",
+  "bloques": [
+    {
+      "tipo": "revelar",
+      "items": [
+        "Tus manos, siempre tan cuidadas y bonitas, y siempre con los complementos perfectos.",
+        "Tu \"en verdad\" y tu \"hablando en serio\".",
+        "Cómo eres con tus alumnos: comprensiva, cariñosa, buscando lo mejor para cada uno. Les educas lo mejor que sabes, y se nota.",
+        "Que estés ya en la plaza y seas capaz de subir a casa a maquillarte para volver a bajar… para 3 o 4 horas. Porque un finde es obligatorio ponerse guapa y tomarse un vinito.",
+        "Que siempre sabes lo que necesito: si estar solo, un poco de cariño o simplemente que me escuchen.",
+        "Tu manía de planificarlo todo: el finde, lo que vamos a hacer dentro de no sé cuánto…",
+        "…y que luego me sueltes: \"Es que Jon, te la suda todo, tío, no planeas nada, eres un pasota. Pues yo también voy a pasar\". (Spoiler: nunca pasas).",
+        "Lo generosa que eres con tu familia y tus amigos, sin darle ninguna importancia al dinero.",
+        "Que me has enseñado a ser más empático y a pensar más con el corazón que con la cabeza.",
+        "Y lo que más: que te preocupas por mí, y que todo lo que piensas (el plan del día, el del finde, el futuro) lo piensas conmigo y para mí."
+      ]
+    },
+    { "tipo": "firma", "texto": "Te quiero, Jon" }
+  ]
+}
