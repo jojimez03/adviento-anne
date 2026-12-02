@@ -1,0 +1,9 @@
+{
+  "titulo": "Nuestra canción",
+  "bloques": [
+    { "tipo": "spotify", "url": "https://open.spotify.com/track/0wpMKiXORO28u3C439Qj5C" },
+    { "tipo": "texto", "estilo": "carta", "texto": "Esta canción me lleva directo al verano. A ti, a los dos felices, sin más preocupación que ir a la playa y decidir dónde comer." },
+    { "tipo": "texto", "estilo": "carta", "texto": "Me recuerda al paraíso. Y yo no me imagino el paraíso sin ti." },
+    { "tipo": "firma", "texto": "Jon" }
+  ]
+}
