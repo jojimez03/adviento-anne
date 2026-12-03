@@ -59,7 +59,7 @@ function el(tag, props = {}, hijos = []) {
   for (const h of hijos) e.appendChild(h);
   return e;
 }
-const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\s+/g, " ").trim();
+const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^\p{L}\p{N}\s]/gu, "").replace(/\s+/g, " ").trim();
 function mezclar(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 // WhatsApp sin número: abre WhatsApp con el texto escrito y ella elige el contacto
 function whatsapp(texto) { window.open("https://wa.me/?text=" + encodeURIComponent(texto), "_blank"); }
@@ -247,6 +247,36 @@ function renderBloque(b, clave) {
     case "audio": return el("audio", { src: b.src, controls: true });
     case "enlace": return el("a", { className: "boton", href: b.url, target: "_blank", rel: "noopener", textContent: b.texto || "Abrir" });
     case "firma": return el("p", { className: "firma", textContent: b.texto });
+
+    // --- Pistas que se desbloquean a horas fijas del día de la puerta ---
+    case "pistas": {
+      const dia = parseInt(clave, 10);
+      const caja = el("div", { className: "caja" }, [el("p", { className: "etiqueta", textContent: b.titulo || "Pistas" })]);
+      const lista = el("ol", { className: "revelar-lista" });
+      const espera = el("p", { className: "pista-espera" });
+      caja.append(lista, espera);
+      const momento = h => { const [hh, mm] = h.split(":").map(Number); return Date.UTC(ANIO, 11, dia, hh - UTC_OFFSET_DIC, mm || 0); };
+      let mostradas = -1;
+      const actualizar = () => {
+        const t = ahora().getTime();
+        const pistas = b.pistas || [];
+        const visibles = pistas.filter(p => !p.hora || momento(p.hora) <= t);
+        if (visibles.length !== mostradas) {
+          if (mostradas >= 0 && visibles.length > mostradas) celebrar();
+          mostradas = visibles.length;
+          lista.innerHTML = "";
+          visibles.forEach(p => lista.appendChild(el("li", { textContent: p.texto })));
+        }
+        const sig = pistas.find(p => p.hora && momento(p.hora) > t);
+        if (!sig) { espera.textContent = ""; return false; }
+        const s = Math.floor((momento(sig.hora) - t) / 1000);
+        espera.textContent = `Siguiente pista a las ${sig.hora} (en ${dos(Math.floor(s / 3600))}:${dos(Math.floor((s % 3600) / 60))}:${dos(s % 60)})`;
+        return true;
+      };
+      actualizar();
+      const iv = setInterval(() => { if (!caja.isConnected || !actualizar()) clearInterval(iv); }, 1000);
+      return caja;
+    }
 
     // --- Revelado tocando ---
     case "revelar": {

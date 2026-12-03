@@ -1,0 +1,20 @@
+{
+  "titulo": "Búsqueda del tesoro",
+  "bloques": [
+    { "tipo": "texto", "texto": "Hoy toca moverse: hay un regalo escondido y tienes que encontrarlo. Cada cierto tiempo te iré dando una pista más." },
+    { "tipo": "pistas", "titulo": "Pistas", "pistas": [
+      { "texto": "Está en tu cuarto. Y no, no está en el suelo." },
+      { "hora": "10:00", "texto": "Mira más arriba: me gustan las estanterías." },
+      { "hora": "11:00", "texto": "Algo que normalmente va en tu cabeza me está tapando." },
+      { "hora": "12:00", "texto": "Le Maris guarda mi secreto." }
+    ] },
+    { "tipo": "candado",
+      "pregunta": "¿Lo tienes? Escribe las iniciales que aparecen en él para abrir tu mensaje.",
+      "respuestas": ["hsn", "h s n"],
+      "bloques": [
+        { "tipo": "texto", "estilo": "carta", "texto": "¡Lo encontraste! 🐟" },
+        { "tipo": "texto", "estilo": "carta", "texto": "Como tú no comes pescado, alguien tiene que asegurarse de que no te falte de nada. Así que aquí tienes tu omega 3: yo me cuido… y te cuido a ti." },
+        { "tipo": "firma", "texto": "Jon" }
+      ] }
+  ]
+}
