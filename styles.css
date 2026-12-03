@@ -193,6 +193,9 @@ main { max-width: 560px; margin: 0 auto; }
 .pista-espera { color: var(--suave); font-size: 14px; margin: 4px 0 0 !important; font-variant-numeric: tabular-nums; }
 .pista-espera:empty { display: none; }
 
+.escribir-area { width: 100%; font: inherit; font-size: 16px; padding: 10px 14px; border: 1.5px solid var(--rosa-claro); border-radius: 14px; outline: none; resize: vertical; background: #fff; margin-bottom: 6px; }
+.escribir-area:focus { border-color: var(--rosa); }
+
 /* Vale */
 .vale {
   position: relative; text-align: center; margin-bottom: 14px; padding: 22px 18px 16px;

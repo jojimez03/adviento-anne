@@ -278,6 +278,22 @@ function renderBloque(b, clave) {
       return caja;
     }
 
+    // --- Caja para que ella escriba y te lo mande por WhatsApp ---
+    case "escribir": {
+      const caja = el("div", { className: "caja" });
+      if (b.titulo) caja.appendChild(el("p", { className: "etiqueta", textContent: b.titulo }));
+      if (b.pregunta) caja.appendChild(el("p", { className: "dato", textContent: b.pregunta }));
+      const area = el("textarea", { className: "escribir-area", placeholder: b.placeholder || "Escribe aquí…", rows: 3 });
+      const btn = el("button", { className: "boton", textContent: b.boton || "Mandárselo a Jon" });
+      btn.addEventListener("click", () => {
+        const txt = area.value.trim();
+        if (!txt) { area.focus(); return; }
+        whatsapp((b.prefijo ? b.prefijo + " " : "") + txt);
+      });
+      caja.append(area, btn);
+      return caja;
+    }
+
     // --- Revelado tocando ---
     case "revelar": {
       const caja = el("div", { className: "caja" });

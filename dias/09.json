@@ -47,6 +47,14 @@
                   "texto": "Aprobada con nota 🎓 Sabes de mí más de lo que me gustaría admitir."
                 },
                 {
+                  "tipo": "escribir",
+                  "titulo": "Tu premio",
+                  "pregunta": "Dime una cosa que cambiarías de mí. Sin piedad 😏",
+                  "placeholder": "Yo cambiaría…",
+                  "prefijo": "Una cosa que cambiaría de ti:",
+                  "boton": "Mandárselo a Jon"
+                },
+                {
                   "tipo": "firma",
                   "texto": "Jon"
                 }
