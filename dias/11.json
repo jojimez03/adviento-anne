@@ -1,0 +1,58 @@
+{
+  "titulo": "Donde empezó todo",
+  "bloques": [
+    {
+      "tipo": "candado",
+      "pregunta": "Contraseña, por favor 🔒",
+      "respuestas": [
+        "eso es",
+        "esoes"
+      ],
+      "pista": "Si no la tienes… ya sabes a quién pedírsela 😏",
+      "bloques": [
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Todo empezó un 1 de mayo de 2023… y que conste que fuiste tú la que respondió a mi historia 😏"
+        },
+        {
+          "tipo": "imagen",
+          "src": "fotos/11/1.jpg"
+        },
+        {
+          "tipo": "imagen",
+          "src": "fotos/11/2.jpg"
+        },
+        {
+          "tipo": "imagen",
+          "src": "fotos/11/3.jpg"
+        },
+        {
+          "tipo": "imagen",
+          "src": "fotos/11/4.jpg"
+        },
+        {
+          "tipo": "imagen",
+          "src": "fotos/11/5.jpg"
+        },
+        {
+          "tipo": "imagen",
+          "src": "fotos/11/6.jpg"
+        },
+        {
+          "tipo": "imagen",
+          "src": "fotos/11/7.jpg"
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Quién me iba a decir que una conversación llena de tonterías iba a acabar siendo la más importante de mi vida."
+        },
+        {
+          "tipo": "firma",
+          "texto": "Jon"
+        }
+      ]
+    }
+  ]
+}
