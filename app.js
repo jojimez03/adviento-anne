@@ -398,7 +398,12 @@ function renderBloque(b, clave) {
       tablero.style.gridTemplateColumns = `repeat(${N}, 1fr)`;
       const info = el("p", { className: "puzzle-info", textContent: "Toca dos piezas para cambiarlas de sitio" });
       caja.append(tablero, info);
-      const resuelto = () => { info.textContent = b.mensaje || "¡Conseguido! ✦"; };
+      const premio = el("div", { className: "puzzle-premio" });
+      caja.appendChild(premio);
+      const resuelto = () => {
+        info.textContent = b.mensaje || "¡Conseguido! ✦";
+        if (b.bloques && !premio.childElementCount) renderBloques(b.bloques, premio, clave);
+      };
 
       recortarCuadrado(b.src).then(url => {
         if (mem.get(k, false)) { tablero.replaceWith(el("img", { src: url, className: "puzzle-final", alt: "" })); resuelto(); return; }

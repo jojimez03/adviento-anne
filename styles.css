@@ -290,6 +290,8 @@ main { max-width: 560px; margin: 0 auto; }
 .pieza.sel { outline: 3px solid var(--rosa-oscuro); outline-offset: -3px; filter: brightness(1.15); z-index: 1; }
 .puzzle-tablero.resuelto { gap: 0; }
 .puzzle-final { border-radius: 12px; }
+.puzzle-premio { margin-top: 14px; animation: aparecer .6s ease; }
+.puzzle-premio:empty { display: none; }
 .puzzle-info { text-align: center; color: var(--suave); font-size: 14px; margin-top: 8px !important; }
 
 .pie { text-align: center; color: var(--suave); font-size: 12px; margin-top: 34px; }

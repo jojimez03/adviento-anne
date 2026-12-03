@@ -1,0 +1,12 @@
+{
+  "titulo": "Un recuerdo en 25 piezas",
+  "bloques": [
+    { "tipo": "puzzle", "src": "fotos/05.jpg", "tamano": 5, "mensaje": "¡Tailandia! 🐘",
+      "bloques": [
+        { "tipo": "texto", "estilo": "carta", "texto": "Me encanta viajar, y me encanta hacerlo contigo." },
+        { "tipo": "texto", "estilo": "carta", "texto": "Este año tenemos dos destinos impresionantes por delante: Nápoles y Cabo Verde. Y yo solo quiero seguir explorando el mundo a tu lado." },
+        { "tipo": "firma", "texto": "Jon" }
+      ]
+    }
+  ]
+}
