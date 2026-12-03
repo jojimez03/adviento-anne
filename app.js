@@ -347,7 +347,7 @@ function renderBloque(b, clave) {
       let fallos = 0;
       const probar = () => {
         const resp = norm(input.value), validas = (b.respuestas || []).map(norm);
-        if (b.contiene ? validas.some(v => resp.includes(v)) : validas.includes(resp)) { mem.set(k, true); desbloquear(true); return; }
+        if (b.cualquiera ? resp.length >= 3 : b.contiene ? validas.some(v => resp.includes(v)) : validas.includes(resp)) { mem.set(k, true); desbloquear(true); return; }
         fallos++;
         msg.textContent = b.pista && fallos >= 2 ? `Pista: ${b.pista}` : "Mmm… no 🙈 Prueba otra vez";
         caja.classList.remove("temblar"); void caja.offsetWidth; caja.classList.add("temblar");

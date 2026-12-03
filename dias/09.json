@@ -1,0 +1,60 @@
+{
+  "titulo": "¿Cuánto sabes de mí?",
+  "bloques": [
+    {
+      "tipo": "texto",
+      "texto": "Hoy toca examen sorpresa, profe. Tres preguntas sobre mí: cada respuesta correcta abre la siguiente."
+    },
+    {
+      "tipo": "candado",
+      "pregunta": "Pregunta 1 de 3: ¿En qué ciudad hice el Erasmus?",
+      "respuestas": [
+        "coimbra"
+      ],
+      "contiene": true,
+      "pista": "Portugal… y empieza por C.",
+      "bloques": [
+        {
+          "tipo": "texto",
+          "texto": "¡Bien! 🇵🇹"
+        },
+        {
+          "tipo": "candado",
+          "pregunta": "Pregunta 2 de 3: ¿En qué posición juego?",
+          "respuestas": [
+            "lateral"
+          ],
+          "contiene": true,
+          "pista": "Voy por la banda… la de la izquierda.",
+          "bloques": [
+            {
+              "tipo": "texto",
+              "texto": "¡Correcto! ⚽"
+            },
+            {
+              "tipo": "candado",
+              "pregunta": "Pregunta 3 de 3: ¿Cuál es mi manía más rara? Piénsalo bien, que tengo unas cuantas…",
+              "cualquiera": true,
+              "bloques": [
+                {
+                  "tipo": "texto",
+                  "estilo": "carta",
+                  "texto": "Mmm… no sé si es la más rara, pero te la doy por buena 😂"
+                },
+                {
+                  "tipo": "texto",
+                  "estilo": "carta",
+                  "texto": "Aprobada con nota 🎓 Sabes de mí más de lo que me gustaría admitir."
+                },
+                {
+                  "tipo": "firma",
+                  "texto": "Jon"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
