@@ -1,0 +1,24 @@
+{
+  "titulo": "Plan de estudio",
+  "bloques": [
+    {
+      "tipo": "texto",
+      "texto": "Ya sabes que hoy tengo muchísimo que estudiar…"
+    },
+    {
+      "tipo": "rasca",
+      "texto": "…pero esta tarde es toda tuya 🎄"
+    },
+    {
+      "tipo": "cita",
+      "cuando": "Hoy, sobre las 18:00",
+      "donde": "Te recojo en tu casa",
+      "ropa": "Cambiada, abrigada y lista… guapísima, como siempre",
+      "pista": "Luces, paseo… y una cena de las que nos gustan."
+    },
+    {
+      "tipo": "firma",
+      "texto": "Jon"
+    }
+  ]
+}

@@ -5,7 +5,8 @@
       "tipo": "candado",
       "pregunta": "¿Dónde fue nuestro primer beso?",
       "respuestas": [
-        "coche"
+        "coche",
+        "camino"
       ],
       "contiene": true,
       "pista": "Tenía cuatro ruedas… y un conductor muy nervioso.",
