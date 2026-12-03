@@ -1,0 +1,45 @@
+{
+  "titulo": "¿Te acuerdas?",
+  "bloques": [
+    {
+      "tipo": "candado",
+      "pregunta": "¿Dónde fue nuestro primer beso?",
+      "respuestas": [
+        "coche"
+      ],
+      "contiene": true,
+      "pista": "Tenía cuatro ruedas… y un conductor muy nervioso.",
+      "bloques": [
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "En mi coche, en un camino por ahí."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Era un día en el que no me esperaba que pasara nada. Para mí era un acercamiento más, una forma de pasar más tiempo juntos. Fuimos a ver la casa de Asier y estuvimos ahí tirados, hablando."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Y al volver, sin esperármelo, te subiste a mi coche. Me quedé tan asustado y tan loco que hasta te pregunté \"¿a dónde vas?\" 😂"
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Nos fuimos a un camino y estuvimos hablando muchísimo rato. La tensión se palpaba en el ambiente… y al final pasó lo que tenía que pasar. Fue el inicio real de todo esto."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Cada vez que recuerdo aquel día me sale la sonrisa tonta de quien recuerda algo bonito para toda la vida."
+        },
+        {
+          "tipo": "firma",
+          "texto": "Jon"
+        }
+      ]
+    }
+  ]
+}
