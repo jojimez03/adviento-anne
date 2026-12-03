@@ -1,0 +1,9 @@
+{
+  "titulo": "Nuestra primera foto",
+  "bloques": [
+    { "tipo": "rasca", "src": "fotos/04.jpg" },
+    { "tipo": "texto", "estilo": "carta", "texto": "Día de Reyes, mañaneo en el txoko. Después de una noche intensa: la primera vez que estuvimos frente a frente… aunque al final no pasara nada." },
+    { "tipo": "texto", "estilo": "carta", "texto": "Quién nos iba a decir lo que venía después." },
+    { "tipo": "firma", "texto": "Jon" }
+  ]
+}
