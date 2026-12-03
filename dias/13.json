@@ -1,0 +1,33 @@
+{
+  "titulo": "La porra ⚽",
+  "bloques": [
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Hoy juego en Calahorra, así que te toca mojarte: ¿cómo va a quedar el partido?"
+    },
+    {
+      "tipo": "revelar",
+      "titulo": "Las reglas",
+      "items": [
+        "Tienes que adivinar si el Cenicero gana, empata o pierde.",
+        "Y además puedes proponer 2 resultados exactos.",
+        "Si aciertas quién gana: vía libre para decidir qué hacemos después del partido (cena, plan… lo que quieras).",
+        "Si aciertas el resultado exacto: vía libre para elegir el capricho que quieras. Sin límites (bueno, casi 😅).",
+        "Y ojo: la porra tiene que llegarme antes de que empiece el partido."
+      ]
+    },
+    {
+      "tipo": "escribir",
+      "titulo": "Tu porra",
+      "pregunta": "¿Gana el Cenicero, empate o pierde? ¿Y tus 2 resultados exactos?",
+      "placeholder": "Ej: gana el Cenicero · 2-1 y 3-1",
+      "prefijo": "Mi porra ⚽:",
+      "boton": "Mandarle la porra a Jon"
+    },
+    {
+      "tipo": "firma",
+      "texto": "Jon"
+    }
+  ]
+}
