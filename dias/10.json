@@ -1,0 +1,29 @@
+{
+  "titulo": "Se acabó lo fácil",
+  "bloques": [
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Diez días de cartitas, canciones y recuerdos bonitos… ya te estabas acostumbrando, ¿eh?"
+    },
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Pues hoy no. Hoy te la tienes que ganar."
+    },
+    {
+      "tipo": "reto",
+      "texto": "Antes de las 20:00, mándame una foto de lo más navideño de tu clase. Y tú tienes que salir en ella con tu mejor cara de Mamá Noel 🎅 (sin niños en la foto, profe).",
+      "boton": "Mandarle la foto a Jon",
+      "mensaje": "Reto cumplido 🎅 Ahí va mi foto… ¡quiero mi contraseña!"
+    },
+    {
+      "tipo": "texto",
+      "texto": "Si cumples, te mando la contraseña para abrir la puerta de mañana. Si no… mañana te toca mirar una puerta cerrada 😏"
+    },
+    {
+      "tipo": "firma",
+      "texto": "Jon"
+    }
+  ]
+}
