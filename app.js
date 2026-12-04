@@ -445,6 +445,7 @@ function renderBloque(b, clave) {
         el("div", { className: "candado-fila" }, [input, btn]),
         msg
       );
+      if (b.subtitulo) caja.insertBefore(el("p", { className: "dato", textContent: b.subtitulo }), caja.querySelector(".candado-fila"));
       if (b.pista && b.botonPista) {
         const bp = el("button", { className: "boton-pista", textContent: "💡 Obtener pista" });
         bp.addEventListener("click", () => { bp.replaceWith(el("p", { className: "candado-msg", textContent: `Pista: ${b.pista}` })); });

@@ -42,13 +42,13 @@
               "tipo": "candado",
               "etiqueta": "🎵 Canción · 3/3",
               "grande": true,
-              "pregunta": "🥁🔔🪘🎉👶✨",
+              "pregunta": "🥁🪘🎶🎉",
               "respuestas": [
-                "PENDIENTE-TITULO"
+                "platillos y panderos"
               ],
               "contiene": true,
               "botonPista": true,
-              "pista": "(pendiente)",
+              "pista": "Una canción que suena las últimas Navidades, con la que se hacen bastantes TikToks… entre zambombas…",
               "bloques": [
                 {
                   "tipo": "texto",
@@ -63,7 +63,8 @@
                   "tipo": "firma",
                   "texto": "Jon"
                 }
-              ]
+              ],
+              "subtitulo": "Completa la frase: «Entre zambombas…»"
             }
           ]
         }
