@@ -1,0 +1,73 @@
+{
+  "titulo": "Adivina, adivinanza",
+  "bloques": [
+    {
+      "tipo": "texto",
+      "texto": "Dos pelis y una canción de Navidad escondidas en emojis. Cada acierto abre la siguiente."
+    },
+    {
+      "tipo": "candado",
+      "etiqueta": "🎬 Peli · 1/3",
+      "grande": true,
+      "pregunta": "🏠👦😱🎄",
+      "respuestas": [
+        "solo en casa",
+        "home alone"
+      ],
+      "contiene": true,
+      "botonPista": true,
+      "pista": "Un niño, una casa enorme y dos ladrones muy torpes.",
+      "bloques": [
+        {
+          "tipo": "texto",
+          "texto": "¡Bien! 🏠"
+        },
+        {
+          "tipo": "candado",
+          "etiqueta": "🎬 Peli · 2/3",
+          "grande": true,
+          "pregunta": "💚😠🎄🎁",
+          "respuestas": [
+            "grinch"
+          ],
+          "contiene": true,
+          "botonPista": true,
+          "pista": "Odia la Navidad… y es verde.",
+          "bloques": [
+            {
+              "tipo": "texto",
+              "texto": "¡Correcto! 💚"
+            },
+            {
+              "tipo": "candado",
+              "etiqueta": "🎵 Canción · 3/3",
+              "grande": true,
+              "pregunta": "🥁🔔🪘🎉👶✨",
+              "respuestas": [
+                "PENDIENTE-TITULO"
+              ],
+              "contiene": true,
+              "botonPista": true,
+              "pista": "(pendiente)",
+              "bloques": [
+                {
+                  "tipo": "texto",
+                  "texto": "¡Esa es! 🎶"
+                },
+                {
+                  "tipo": "texto",
+                  "estilo": "carta",
+                  "texto": "¡Tres de tres! 🎬 Eres una experta en Navidad… lástima que todavía no hayas adivinado lo que te tengo preparado para el 25 😏"
+                },
+                {
+                  "tipo": "firma",
+                  "texto": "Jon"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

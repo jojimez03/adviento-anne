@@ -7,15 +7,26 @@ const UTC_OFFSET_DIC = 1;         // En diciembre Madrid está en UTC+1
 const ORDEN = [7, 14, 2, 19, 11, 23, 5, 16, 1, 21, 9, 13, 18, 3, 24, 10, 6, 20, 15, 4, 22, 12, 17, 8];
 
 // ===== Almacenamiento local (puede fallar en algunos contextos) =====
+const pref = () => (modoVista ? "vista-" : "");
 const mem = {
-  get(k, def) { try { const v = localStorage.getItem(k); return v === null ? def : JSON.parse(v); } catch { return def; } },
-  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* nada */ } },
+  get(k, def) { try { const v = localStorage.getItem(pref() + k); return v === null ? def : JSON.parse(v); } catch { return def; } },
+  set(k, v) { try { localStorage.setItem(pref() + k, JSON.stringify(v)); } catch { /* nada */ } },
 };
 
 // ===== Hora "real" =====
 // Se usa la hora del servidor (cabecera Date) para que cambiar la fecha del móvil no sirva de nada.
 // Para probar (solo en local): ?fecha=2026-12-05T08:00:00+01:00
 let desfase = 0;
+// Vista previa para Jon: ?vista=CLAVE (solo se guarda el hash de la clave)
+const HASH_VISTA = "733073ff0f66a112c47e1c86e5b22fd7cd32afbf1754953caea6c429fda48cc2";
+let modoVista = false;
+async function comprobarVista() {
+  const v = new URLSearchParams(location.search).get("vista");
+  if (!v || !crypto.subtle) return;
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(v));
+  const hex = [...new Uint8Array(buf)].map(x => x.toString(16).padStart(2, "0")).join("");
+  modoVista = hex === HASH_VISTA;
+}
 async function sincronizarHora() {
   const prueba = new URLSearchParams(location.search).get("fecha");
   const local = ["localhost", "127.0.0.1"].includes(location.hostname);
@@ -39,6 +50,7 @@ function partesMadrid(fecha) {
 
 // Número de la última puerta disponible (0 = ninguna)
 function ultimaDisponible(fecha) {
+  if (modoVista) return 25;
   const { anio, mes, dia, hora } = partesMadrid(fecha);
   if (anio > ANIO) return 25;
   if (anio < ANIO || mes < 12) return 0;
@@ -122,6 +134,7 @@ function tick() {
   const u = ultimaDisponible(t);
   if (u !== ultimaPintada) { ultimaPintada = u; pintar(u); }
   const p = proximaApertura(u);
+  if (modoVista) { cuenta.innerHTML = '<span class="cuenta-label">👀 Vista previa de Jon · todo abierto</span>'; return; }
   if (p === null) {
     // TODO: decidir qué pasa cuando ya no quedan puertas
     cuenta.innerHTML = '<span class="cuenta-label">¡Feliz Navidad!</span>';
@@ -171,7 +184,12 @@ async function abrir(dia, boton) {
 
   let datos;
   try {
-    const r = await fetch(`dias/${dos(dia)}.json`, { cache: "no-store" });
+    let r = null;
+    if (modoVista) {
+      r = await fetch(`borradores/${dos(dia)}.json`, { cache: "no-store" });
+      if (r.ok) tDia.textContent += " · BORRADOR";
+    }
+    if (!r || !r.ok) r = await fetch(`dias/${dos(dia)}.json`, { cache: "no-store" });
     if (!r.ok) throw new Error("no está");
     datos = await r.json();
   } catch {
@@ -416,17 +434,22 @@ function renderBloque(b, clave) {
         const resp = norm(input.value), validas = (b.respuestas || []).map(norm);
         if (b.cualquiera ? resp.length >= 3 : b.contiene ? validas.some(v => resp.includes(v)) : validas.includes(resp)) { mem.set(k, true); desbloquear(true); return; }
         fallos++;
-        msg.textContent = b.pista && fallos >= 2 ? `Pista: ${b.pista}` : "Mmm… no 🙈 Prueba otra vez";
+        msg.textContent = b.pista && !b.botonPista && fallos >= 2 ? `Pista: ${b.pista}` : "Mmm… no 🙈 Prueba otra vez";
         caja.classList.remove("temblar"); void caja.offsetWidth; caja.classList.add("temblar");
       };
       btn.addEventListener("click", probar);
       input.addEventListener("keydown", e => { if (e.key === "Enter") probar(); });
       caja.append(
-        el("p", { className: "etiqueta", textContent: "🔒 Solo para ti" }),
-        el("p", { className: "dato", textContent: b.pregunta }),
+        el("p", { className: "etiqueta", textContent: b.etiqueta || "🔒 Solo para ti" }),
+        el(b.grande ? "p" : "p", { className: b.grande ? "candado-grande" : "dato", textContent: b.pregunta }),
         el("div", { className: "candado-fila" }, [input, btn]),
         msg
       );
+      if (b.pista && b.botonPista) {
+        const bp = el("button", { className: "boton-pista", textContent: "💡 Obtener pista" });
+        bp.addEventListener("click", () => { bp.replaceWith(el("p", { className: "candado-msg", textContent: `Pista: ${b.pista}` })); });
+        caja.appendChild(bp);
+      }
       return caja;
     }
 
@@ -606,7 +629,7 @@ function recortarCuadrado(src) {
 
 // ===== Arranque =====
 decorar();
-sincronizarHora().then(() => { tick(); setInterval(tick, 1000); });
+Promise.all([comprobarVista(), sincronizarHora()]).then(() => { tick(); setInterval(tick, 1000); });
 // Al volver a la app, se resincroniza la hora
 document.addEventListener("visibilitychange", () => { if (!document.hidden) sincronizarHora().then(tick); });
 
