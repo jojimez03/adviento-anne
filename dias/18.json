@@ -1,0 +1,23 @@
+{
+  "titulo": "Misión para esta noche",
+  "bloques": [
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Esta noche sales, así que te dejo unas misiones. Cuantas más cumplas, mejor 😏"
+    },
+    {
+      "tipo": "texto",
+      "texto": "🥂 Brinda por mí al menos una vez.\n📸 Mándame una foto con tus amigas.\n💃 Baila la de las zambombas, platillos y panderos.\n🎤 Consigue que alguien cante un villancico contigo.\n💬 Escríbeme antes de irte a dormir, aunque sea un \"ya estoy en casa\"."
+    },
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Y no trasnoches demasiado… mañana por la tarde eres mía. Del resto no te digo nada 🤐"
+    },
+    {
+      "tipo": "firma",
+      "texto": "Jon"
+    }
+  ]
+}
