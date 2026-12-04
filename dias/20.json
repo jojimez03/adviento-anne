@@ -14,9 +14,13 @@
         "¿Cuándo supiste que esto iba en serio?",
         "¿Qué día nuestro te gustaría que no se te olvidara nunca?",
         "¿Qué sitio del mundo tenemos que conocer sí o sí juntos? (y no vale decir Maldivas 😏)",
-        "¿Cómo te imaginas que seremos dentro de 10 años?",
         "¿Qué es algo que nunca hemos hecho y quieres que hagamos el año que viene?"
       ]
+    },
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Última misión: coge el móvil y grabemos un vídeo contándonos cómo creemos que será nuestra vida dentro de 5 años. Lo guardamos y no lo vemos hasta diciembre de 2031."
     },
     {
       "tipo": "firma",
