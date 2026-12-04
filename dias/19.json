@@ -1,0 +1,38 @@
+{
+  "titulo": "Hoy, todo para ti",
+  "bloques": [
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Buenos días… o buenas tardes, que te conozco 😏"
+    },
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Anoche saliste, así que hoy toca recuperarse. Y de eso me encargo yo."
+    },
+    {
+      "tipo": "cita",
+      "cuando": "Esta tarde",
+      "donde": "Spa de Lobete",
+      "ropa": "Bañador, chanclas y ganas de no hacer nada (el gorro lo llevo yo)",
+      "pista": "Agua calentita, burbujas y cero preocupaciones."
+    },
+    {
+      "tipo": "cita",
+      "cuando": "Esta noche",
+      "donde": "Es sorpresa 🤫",
+      "ropa": "Algo bonito… aunque tú vas guapa con cualquier cosa",
+      "pista": "Una cena romántica, solo tú y yo."
+    },
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Es nuestra última cita antes de Navidad, y quiero que sea especial. Como tú."
+    },
+    {
+      "tipo": "firma",
+      "texto": "Te quiero, Jon"
+    }
+  ]
+}
