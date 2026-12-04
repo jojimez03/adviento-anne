@@ -1,0 +1,26 @@
+{
+  "titulo": "Preguntas para un domingo sin prisa",
+  "bloques": [
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Hoy no hay prisa. Quédate un ratito más en la cama y vamos a contestarnos esto, los dos, por turnos."
+    },
+    {
+      "tipo": "revelar",
+      "items": [
+        "¿Cuál ha sido tu momento favorito de este año juntos?",
+        "¿Qué manía mía te hace más gracia (y cuál te saca de quicio)?",
+        "¿Cuándo supiste que esto iba en serio?",
+        "¿Qué día nuestro te gustaría que no se te olvidara nunca?",
+        "¿Qué sitio del mundo tenemos que conocer sí o sí juntos? (y no vale decir Maldivas 😏)",
+        "¿Cómo te imaginas que seremos dentro de 10 años?",
+        "¿Qué es algo que nunca hemos hecho y quieres que hagamos el año que viene?"
+      ]
+    },
+    {
+      "tipo": "firma",
+      "texto": "Jon"
+    }
+  ]
+}
