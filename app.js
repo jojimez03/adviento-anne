@@ -294,6 +294,57 @@ function renderBloque(b, clave) {
       return caja;
     }
 
+    // --- ¿Qué prefieres? Dilemas con la respuesta de Jon y su apuesta ---
+    case "dilemas": {
+      const k = `dilemas-${clave}`;
+      const items = b.items || [];
+      const elegidas = mem.get(k, []);
+      const caja = el("div", { className: "dilemas" });
+      const pintarFinal = animar => {
+        const aciertos = items.filter((it, i) => elegidas[i] === it.creo).length;
+        const f = b.finales || {};
+        const txt = (aciertos === items.length ? f.alto : aciertos >= Math.ceil(items.length / 2) ? f.medio : f.bajo) || "";
+        const fin = el("div", { className: "dilema-final" }, [
+          el("p", { className: "dilema-marcador", textContent: `Te conozco ${aciertos} de ${items.length}` }),
+          el("p", { className: "carta", textContent: txt.replace("{n}", aciertos) }),
+        ]);
+        caja.appendChild(fin);
+        if (b.firma) caja.appendChild(el("p", { className: "firma", textContent: b.firma }));
+        if (animar) celebrar();
+      };
+      const pintarItem = (i, animar) => {
+        if (i >= items.length) { pintarFinal(animar); return; }
+        const it = items[i];
+        const tarjeta = el("div", { className: "caja dilema" }, [
+          el("p", { className: "etiqueta", textContent: `¿Qué prefieres? · ${i + 1}/${items.length}` }),
+        ]);
+        if (it.pregunta) tarjeta.appendChild(el("p", { className: "dato", textContent: it.pregunta }));
+        const opciones = [it.a, it.b];
+        const fila = el("div", { className: "dilema-fila" });
+        const botones = opciones.map((op, j) => el("button", { className: "dilema-op", textContent: op }));
+        botones.forEach(x => fila.appendChild(x));
+        tarjeta.appendChild(fila);
+        caja.appendChild(tarjeta);
+        const revelar = (j, anim) => {
+          botones.forEach((x, n) => { x.disabled = true; x.classList.toggle("elegida", n === j); });
+          const ok = j === it.creo;
+          tarjeta.append(
+            el("p", { className: "dilema-res", textContent: `Yo: ${opciones[it.jon]}` }),
+            el("p", { className: "dilema-res", textContent: `Creía que tú: ${opciones[it.creo]} ${ok ? "✅" : "❌"}` })
+          );
+          if (it.nota) tarjeta.appendChild(el("p", { className: "dilema-nota", textContent: it.nota }));
+          pintarItem(i + 1, anim);
+        };
+        if (elegidas[i] !== undefined) { revelar(elegidas[i], false); return; }
+        botones.forEach((x, j) => x.addEventListener("click", () => {
+          elegidas[i] = j; mem.set(k, elegidas); revelar(j, true);
+          setTimeout(() => caja.lastElementChild?.scrollIntoView({ behavior: "smooth", block: "nearest" }), 50);
+        }));
+      };
+      pintarItem(0, false);
+      return caja;
+    }
+
     // --- Revelado tocando ---
     case "revelar": {
       const caja = el("div", { className: "caja" });

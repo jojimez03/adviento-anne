@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Qué prefieres?",
+  "bloques": [
+    {
+      "tipo": "texto",
+      "texto": "5 dilemas. Elige rápido y sin pensar demasiado… y después verás qué elegí yo y qué creía que elegirías tú."
+    },
+    {
+      "tipo": "dilemas",
+      "items": [
+        {
+          "a": "Planificar todo el finde",
+          "b": "Improvisar",
+          "jon": 1,
+          "creo": 0
+        },
+        {
+          "a": "Un año sin vino",
+          "b": "Un año sin maquillarte",
+          "jon": 1,
+          "creo": 0
+        },
+        {
+          "a": "Un mes sin móvil",
+          "b": "Un mes sin ver a tus amigas",
+          "jon": 0,
+          "creo": 0
+        },
+        {
+          "a": "Navidad con nieve",
+          "b": "Navidad en la playa",
+          "jon": 0,
+          "creo": 1
+        },
+        {
+          "a": "Revivir un día de nuestro pasado",
+          "b": "Ver un día de nuestro futuro",
+          "jon": 0,
+          "creo": 0
+        }
+      ],
+      "finales": {
+        "alto": "5 de 5. Te conozco mejor que tú misma 😏",
+        "medio": "Nada mal… aunque todavía me quedan cosas por descubrir de ti. Y me encanta.",
+        "bajo": "Vale, vale… me queda mucho por aprender. Pero tengo toda la vida para hacerlo."
+      },
+      "firma": "Jon"
+    }
+  ]
+}
