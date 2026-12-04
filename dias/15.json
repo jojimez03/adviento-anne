@@ -1,0 +1,60 @@
+{
+  "titulo": "Lo que admiro de ti",
+  "bloques": [
+    {
+      "tipo": "sobre",
+      "remite": "Para Anne",
+      "bloques": [
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Anne:"
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Hoy no te voy a contar lo que me gusta de ti, eso ya lo sabes. Hoy te quiero contar lo que admiro."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Admiro lo competente que eres en tu trabajo. Cómo resuelves los problemas y le haces frente a cualquier situación que te pongan delante."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Admiro que vayas siempre con la verdad por delante, diga lo que diga quien sea, porque para ti la verdad siempre gana. No tienes pelos en la lengua en mil situaciones en las que a mí me puede el pudor, y eso me encanta de ti."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Y que seas justa con la gente: con tus amigos más, pero con todo el mundo. Si alguien lo ha hecho mal, lo ha hecho mal; y si lo ha hecho bien, se lo reconoces."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Admiro tu capacidad de sentir. Que te emociones con un TikTok, que empatices con alguien que no tienes delante con tres o cuatro mensajes, y que sepas hacérselo ver y acompañarle."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Admiro la alegría que transmites cuando estás feliz, cuando quieres picar o cuando intentas que alguien esté mejor. En eso eres la mejor."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Y admiro lo que me quieres y me cuidas. Que siempre pienses en mí: en lo que voy a hacer, en si tendré hambre, en si estaré cansado, en si me apetecerá más esto o lo otro."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Ojalá aprenda de ti un poquito cada día."
+        },
+        {
+          "tipo": "firma",
+          "texto": "Te quiero, Jon"
+        }
+      ]
+    }
+  ]
+}
