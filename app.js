@@ -334,7 +334,7 @@ function renderBloque(b, clave) {
         if (i >= items.length) { pintarFinal(animar); return; }
         const it = items[i];
         const tarjeta = el("div", { className: "caja dilema" }, [
-          el("p", { className: "etiqueta", textContent: `¿Qué prefieres? · ${i + 1}/${items.length}` }),
+          el("p", { className: "etiqueta", textContent: `${b.etiqueta || "¿Qué prefieres?"} · ${i + 1}/${items.length}` }),
         ]);
         if (it.pregunta) tarjeta.appendChild(el("p", { className: "dato", textContent: it.pregunta }));
         const opciones = [it.a, it.b];

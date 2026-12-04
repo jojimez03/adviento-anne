@@ -1,0 +1,56 @@
+{
+  "titulo": "¿Quién de los dos…?",
+  "bloques": [
+    {
+      "tipo": "texto",
+      "texto": "Responde sin pensar… y luego verás qué contesté yo."
+    },
+    {
+      "tipo": "dilemas",
+      "etiqueta": "¿Quién de los dos?",
+      "items": [
+        {
+          "pregunta": "¿Quién se duerme antes viendo una peli?",
+          "a": "Anne",
+          "b": "Jon",
+          "jon": 0,
+          "creo": 0
+        },
+        {
+          "pregunta": "¿Quién tarda más en arreglarse?",
+          "a": "Anne",
+          "b": "Jon",
+          "jon": 0,
+          "creo": 0
+        },
+        {
+          "pregunta": "¿Quién se enfada antes cuando tiene hambre?",
+          "a": "Anne",
+          "b": "Jon",
+          "jon": 1,
+          "creo": 1
+        },
+        {
+          "pregunta": "¿Quién pide perdón primero después de discutir?",
+          "a": "Anne",
+          "b": "Jon",
+          "jon": 1,
+          "creo": 1
+        },
+        {
+          "pregunta": "¿Quién se enamoró primero?",
+          "a": "Anne",
+          "b": "Jon",
+          "jon": 0,
+          "creo": 0
+        }
+      ],
+      "finales": {
+        "alto": "Pleno. Somos tal para cual 😏",
+        "medio": "Casi… pero sigo teniendo razón en las que he acertado.",
+        "bajo": "Vale, está claro que tenemos que hablar seriamente de esto 😂"
+      },
+      "firma": "Jon"
+    }
+  ]
+}
