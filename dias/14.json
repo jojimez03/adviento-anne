@@ -1,0 +1,24 @@
+{
+  "titulo": "Nuestras primeras veces",
+  "bloques": [
+    {
+      "tipo": "revelar",
+      "items": [
+        "Las primeras semanas, cuando te decía que no quería nada serio. Me estaba engañando a mí mismo… y tú pensando que quedaba con otras. Nada que ver.",
+        "Cuando le dijiste a tu madre que estabas quedando conmigo. Ahí lo pensé: esto va en serio.",
+        "La primera vez que cenamos juntos fue en tu cumpleaños… con tus padres y tu hermana. A las tres semanas de liarnos ya estaba comiendo con tu familia. Menudo estreno.",
+        "Nuestro primer viaje: Tenerife, en casa de mi tío. Tú ya estabas enamorada de la isla, pero lo que más nos gustó fueron los planes que hacíamos los dos.",
+        "Mi primer regalo de Navidad: el pasaporte de aventuras. Desde entonces intento que mis regalos sean hechos por mí… aunque siempre acabo comprándote algo que sé que te hará ilusión."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Y las que nos quedan."
+    },
+    {
+      "tipo": "firma",
+      "texto": "Jon"
+    }
+  ]
+}
