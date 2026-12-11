@@ -7,10 +7,11 @@ const UTC_OFFSET_DIC = 1;         // En diciembre Madrid está en UTC+1
 const ORDEN = [7, 14, 2, 19, 11, 23, 5, 16, 1, 21, 9, 13, 18, 3, 24, 10, 6, 20, 15, 4, 22, 12, 17, 8];
 
 // ===== Almacenamiento local (puede fallar en algunos contextos) =====
-const pref = () => (modoVista ? "vista-" : "");
+// En vista previa no se guarda nada: cada vez que abres una puerta empieza de cero
+const pref = () => "";
 const mem = {
-  get(k, def) { try { const v = localStorage.getItem(pref() + k); return v === null ? def : JSON.parse(v); } catch { return def; } },
-  set(k, v) { try { localStorage.setItem(pref() + k, JSON.stringify(v)); } catch { /* nada */ } },
+  get(k, def) { if (modoVista) return def; try { const v = localStorage.getItem(pref() + k); return v === null ? def : JSON.parse(v); } catch { return def; } },
+  set(k, v) { if (modoVista) return; try { localStorage.setItem(pref() + k, JSON.stringify(v)); } catch { /* nada */ } },
 };
 
 // ===== Hora "real" =====
@@ -671,6 +672,7 @@ function recortarCuadrado(src) {
 }
 
 // ===== Arranque =====
+try { Object.keys(localStorage).filter(k => k.startsWith("vista-")).forEach(k => localStorage.removeItem(k)); } catch { /* nada */ }
 decorar();
 Promise.all([comprobarVista(), sincronizarHora()]).then(() => { tick(); setInterval(tick, 1000); });
 // Al volver a la app, se resincroniza la hora
