@@ -1,0 +1,55 @@
+{
+  "titulo": "Verdad o reto",
+  "bloques": [
+    {
+      "tipo": "texto",
+      "texto": "Ocho cartas boca abajo. Por turnos: elige una, dale la vuelta y cumple. Sin trampas 😏"
+    },
+    {
+      "tipo": "cartas",
+      "cartas": [
+        {
+          "tipo": "Verdad",
+          "texto": "¿Qué pensaste la primera vez que me viste desnudo/a… de maquillaje? 😏"
+        },
+        {
+          "tipo": "Verdad",
+          "texto": "¿Qué cambiarías de cómo te despierto?"
+        },
+        {
+          "tipo": "Verdad",
+          "texto": "¿Qué es algo que te encanta que te haga y nunca me pides?"
+        },
+        {
+          "tipo": "Verdad",
+          "texto": "¿Qué plan nuestro repetirías mañana mismo?"
+        },
+        {
+          "tipo": "Reto",
+          "texto": "Dame el beso más largo de la mañana."
+        },
+        {
+          "tipo": "Reto",
+          "texto": "Imita cómo hablo cuando me enfado."
+        },
+        {
+          "tipo": "Reto",
+          "texto": "Cántame un villancico entero, sin reírte."
+        },
+        {
+          "tipo": "Reto",
+          "texto": "Hazme un masaje de 2 minutos."
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Y esta noche, a cenar. Eliges tú… o lo jugamos a otra carta 😏"
+    },
+    {
+      "tipo": "firma",
+      "texto": "Jon"
+    }
+  ]
+}

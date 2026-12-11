@@ -363,6 +363,40 @@ function renderBloque(b, clave) {
       return caja;
     }
 
+    // --- Cartas boca abajo (verdad o reto) ---
+    case "cartas": {
+      const k = `cartas-${clave}`;
+      const items = b.cartas || [];
+      let estado = mem.get(k, null);
+      if (!estado || estado.orden?.length !== items.length) {
+        estado = { orden: mezclar([...items.keys()]), giradas: [] };
+        mem.set(k, estado);
+      }
+      const rejillaC = el("div", { className: "cartas" });
+      estado.orden.forEach(idx => {
+        const it = items[idx];
+        const carta = el("button", { className: "carta-jugar" });
+        carta.setAttribute("aria-label", "Dar la vuelta a la carta");
+        const dentro = el("span", { className: "carta-dentro" }, [
+          el("span", { className: "carta-cara carta-dorso", textContent: "?" }),
+          el("span", { className: `carta-cara carta-frente ${it.tipo === "Reto" ? "es-reto" : "es-verdad"}` }, [
+            el("span", { className: "carta-tipo", textContent: it.tipo }),
+            el("span", { className: "carta-texto", textContent: it.texto }),
+          ]),
+        ]);
+        carta.appendChild(dentro);
+        if (estado.giradas.includes(idx)) carta.classList.add("girada");
+        carta.addEventListener("click", () => {
+          if (carta.classList.contains("girada")) return;
+          carta.classList.add("girada");
+          estado.giradas.push(idx); mem.set(k, estado);
+          if (estado.giradas.length === items.length) celebrar();
+        });
+        rejillaC.appendChild(carta);
+      });
+      return rejillaC;
+    }
+
     // --- Revelado tocando ---
     case "revelar": {
       const caja = el("div", { className: "caja" });
