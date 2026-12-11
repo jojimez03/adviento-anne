@@ -40,16 +40,18 @@
           "tipo": "Reto",
           "texto": "Hazme un masaje de 2 minutos."
         }
+      ],
+      "final": [
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Y esta noche, a cenar. Eliges tú… o lo jugamos a otra carta 😏"
+        },
+        {
+          "tipo": "firma",
+          "texto": "Jon"
+        }
       ]
-    },
-    {
-      "tipo": "texto",
-      "estilo": "carta",
-      "texto": "Y esta noche, a cenar. Eliges tú… o lo jugamos a otra carta 😏"
-    },
-    {
-      "tipo": "firma",
-      "texto": "Jon"
     }
   ]
 }

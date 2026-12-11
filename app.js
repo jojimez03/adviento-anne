@@ -378,7 +378,10 @@ function renderBloque(b, clave) {
         const carta = el("button", { className: "carta-jugar" });
         carta.setAttribute("aria-label", "Dar la vuelta a la carta");
         const dentro = el("span", { className: "carta-dentro" }, [
-          el("span", { className: "carta-cara carta-dorso", textContent: "?" }),
+          el("span", { className: `carta-cara carta-dorso ${it.tipo === "Reto" ? "dorso-reto" : ""}` }, [
+            el("span", { className: "dorso-tipo", textContent: it.tipo }),
+            el("span", { className: "dorso-signo", textContent: "?" }),
+          ]),
           el("span", { className: `carta-cara carta-frente ${it.tipo === "Reto" ? "es-reto" : "es-verdad"}` }, [
             el("span", { className: "carta-tipo", textContent: it.tipo }),
             el("span", { className: "carta-texto", textContent: it.texto }),
@@ -390,11 +393,16 @@ function renderBloque(b, clave) {
           if (carta.classList.contains("girada")) return;
           carta.classList.add("girada");
           estado.giradas.push(idx); mem.set(k, estado);
-          if (estado.giradas.length === items.length) celebrar();
+          if (estado.giradas.length === items.length) { mostrarFinal(); celebrar(); }
         });
         rejillaC.appendChild(carta);
       });
-      return rejillaC;
+      const envoltorio = el("div", {}, [rejillaC]);
+      const finalC = el("div", { className: "desbloqueado" });
+      const mostrarFinal = () => { if (!finalC.childElementCount) renderBloques(b.final || [], finalC, clave); };
+      envoltorio.appendChild(finalC);
+      if (estado.giradas.length === items.length) mostrarFinal();
+      return envoltorio;
     }
 
     // --- Revelado tocando ---

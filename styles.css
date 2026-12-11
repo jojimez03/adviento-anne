@@ -223,8 +223,11 @@ main { max-width: 560px; margin: 0 auto; }
 }
 .carta-dorso {
   background: var(--rosa) repeating-linear-gradient(45deg, rgba(255,255,255,.12) 0 8px, transparent 8px 16px);
-  color: #fff; font-family: var(--serif); font-size: 40px; font-weight: 600; box-shadow: 0 4px 12px rgba(184,77,104,.3);
+  color: #fff; box-shadow: 0 4px 12px rgba(184,77,104,.3);
 }
+.carta-dorso.dorso-reto { background-color: var(--oro); box-shadow: 0 4px 12px rgba(169,130,60,.3); }
+.dorso-tipo { font-size: 15px; text-transform: uppercase; letter-spacing: 2px; font-weight: 600; }
+.dorso-signo { font-family: var(--serif); font-size: 38px; font-weight: 600; line-height: 1.1; }
 .carta-frente { transform: rotateY(180deg); background: #fff; border: 2px solid var(--rosa); }
 .carta-frente.es-reto { border-color: var(--oro); }
 .carta-tipo { font-size: 12px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--rosa); margin-bottom: 8px; font-weight: 600; }
