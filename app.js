@@ -187,10 +187,10 @@ async function abrir(dia, boton) {
   try {
     let r = null;
     if (modoVista) {
-      r = await fetch(`borradores/${dos(dia)}.json`, { cache: "no-store" });
+      r = await fetch(`borradores/${dos(dia)}.json?t=${Date.now()}`, { cache: "no-store" });
       if (r.ok) tDia.textContent += " · BORRADOR";
     }
-    if (!r || !r.ok) r = await fetch(`dias/${dos(dia)}.json`, { cache: "no-store" });
+    if (!r || !r.ok) r = await fetch(`dias/${dos(dia)}.json?t=${Date.now()}`, { cache: "no-store" });
     if (!r.ok) throw new Error("no está");
     datos = await r.json();
   } catch {
