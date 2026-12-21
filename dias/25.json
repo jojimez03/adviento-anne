@@ -16,14 +16,14 @@
       "titulo": "Nuestro 2027",
       "items": [
         "✈️ ENERO · 21–24 de enero · Nápoles.",
-        "🌙 FEBRERO · Domingo 14 de febrero, nuestro aniversario · Nada más acabar mi partido, a las pozas de Arnedillo: bañito en agua calentita, tirados tranquilos y el frío fuera.",
+        "🌙 FEBRERO · Domingo 14 de febrero, nuestro aniversario (o, si no, el viernes 12 por la noche) · Nada más acabar mi partido o mi entreno, a las pozas de Arnedillo: bañito en agua calentita, tirados tranquilos y el frío fuera.",
         "🏜️ MARZO · Un sábado antes de Semana Santa (6, 13 o 20 de marzo) · Bardenas Reales por la mañana y Olite por la tarde.",
-        "🧺 ABRIL · Un sábado de finales de abril · Picnic al atardecer entre viñedos en San Vicente de la Sonsierra (con manta, que aún refresca).",
+        "🧺 ABRIL · Un sábado de finales de abril · Picnic al atardecer en los Riscos de Bilibio, en Haro, con el Ebro y las viñas a nuestros pies (con manta, que aún refresca).",
         "🏙️ MAYO · Un finde de mayo · Finde en San Sebastián: pintxos, la Concha y atardecer en el Urgull.",
-        "💧 JUNIO · El día que queramos · El nacedero del Urederra, con su agua turquesa.",
+        "💧 JUNIO · El día que queramos, que yo ya no tengo fútbol ni clases · El nacedero del Urederra, con su agua turquesa.",
         "✈️ JULIO · 27 de julio – 8 de agosto · Cabo Verde.",
         "🌠 AGOSTO · Jueves 12 de agosto · Noche de Perseidas en la sierra: manta, cena y estrellas fugaces.",
-        "🍷 SEPTIEMBRE · Un domingo, en plena vendimia · Cata de vinos en Elciego.",
+        "🍷 SEPTIEMBRE · Un domingo, en plena vendimia · Cata de vinos en una bodega de La Rioja (ya elegiremos cuál).",
         "🍂 OCTUBRE · Un finde de finales de octubre · Finde en la Selva de Irati, con el hayedo en otoño.",
         "🔎 NOVIEMBRE · Un sábado de noviembre · Tarde de detectives en Logroño: escape room y cine.",
         "🎄 DICIEMBRE · Un sábado antes del 20 · A ver las luces de Navidad a una ciudad grande: Donosti, Iruña o Gasteiz (ya veremos cuál)."
@@ -69,7 +69,7 @@
     {
       "tipo": "texto",
       "estilo": "carta",
-      "texto": "Feliz Navidad, cosa guapa. Nos vemos en Nápoles ✈️"
+      "texto": "Feliz Navidad, cosa guapa."
     },
     {
       "tipo": "firma",
