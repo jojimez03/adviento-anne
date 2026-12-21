@@ -1,0 +1,155 @@
+{
+  "titulo": "Ábrela cuando…",
+  "bloques": [
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Hoy no estamos juntos, así que te dejo cartas para todos los días en que tampoco lo estemos."
+    },
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Solo hay una norma: cada sobre se abre cuando toque de verdad. Nada de abrirlos todos hoy por curiosidad… que te conozco 😏"
+    },
+    {
+      "tipo": "sobre",
+      "remite": "Ábrela cuando me eches de menos",
+      "bloques": [
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Ahora mismo me estarás echando de menos. Y yo a ti, te lo aseguro."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Si nos echamos de menos es porque nos queremos mucho, porque nos hacemos bien el uno al otro y porque siempre queremos estar juntos. Y lo vamos a estar toda la vida."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Yo, cuando te echo de menos, pienso en cuál es el próximo día que te voy a ver. Y, sobre todo, me recuerdo a mí mismo que voy a pasar la vida contigo, así que no tengo prisa: vamos a tener tiempo de sobra para cansarnos el uno del otro 😉"
+        },
+        {
+          "tipo": "firma",
+          "texto": "Jon"
+        }
+      ]
+    },
+    {
+      "tipo": "sobre",
+      "remite": "Ábrela cuando hayamos discutido",
+      "bloques": [
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Hola. Hemos discutido. Seguro que te he hablado mal… y supongo que tú a mí también 😏"
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Solo quiero recordarte una cosa: ninguna discusión es más grande que lo nuestro. Lo vamos a arreglar en nada y esto se quedará en el olvido, como todas las anteriores."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Al final quedaremos tú y yo juntos. Como siempre."
+        },
+        {
+          "tipo": "firma",
+          "texto": "Te quiero (aunque ahora mismo no te lo diga), Jon"
+        }
+      ]
+    },
+    {
+      "tipo": "sobre",
+      "remite": "Ábrela cuando tengas un mal día",
+      "bloques": [
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Si todos los días fueran buenos, no existirían los días buenos."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Ya sé que cuando tienes un mal día es una mierda que te digan esto. Pero es la verdad."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Eres fuerte. Siempre sales adelante con todo lo malo que te pone la vida delante, y esta vez no va a ser menos. Y recuerda: mañana será otro día, y volverá a salir el sol. Yo estaré ahí para verlo contigo."
+        },
+        {
+          "tipo": "firma",
+          "texto": "Jon"
+        }
+      ]
+    },
+    {
+      "tipo": "sobre",
+      "remite": "Ábrela cuando no puedas dormir",
+      "bloques": [
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Cuando estamos juntos caes siempre rendida, así que hoy que no puedes dormir he pensado en ayudarte desde la distancia."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "¿Te acuerdas de Tailandia? Cierra los ojos y vuelve allí: las playas de Koh Phangan, el atardecer de Krabi, los buceos en Koh Tao…"
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Y ahora, con eso en la cabeza, imagina nuestro próximo viaje a Filipinas. Tres semanas sin pensar en nada más que en playa, mar y arena. Tú y yo."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Buenas noches, cosa guapa 🌙"
+        },
+        {
+          "tipo": "firma",
+          "texto": "Jon"
+        }
+      ]
+    },
+    {
+      "tipo": "sobre",
+      "remite": "Ábrela cuando necesites reírte",
+      "bloques": [
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Para esos días en que te hace falta una risa, aquí tienes mis mayores ridículos. Ve tocando uno a uno 👇"
+        },
+        {
+          "tipo": "revelar",
+          "titulo": "Los ridículos de tu novio",
+          "items": [
+            "El eructo en Marrakech.",
+            "Sentarme en el sitio de tu padre en la primera comida con tu familia.",
+            "Cuando me mancho y no digo nada hasta llegar a casa.",
+            "Especie vs. especia.",
+            "Y cada vez que digo alguna cosa y te ríes de mí (que son muchas)."
+          ]
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Si ya te estás riendo, misión cumplida. Y si no… vuelve a leer lo del eructo 😂"
+        },
+        {
+          "tipo": "firma",
+          "texto": "Jon"
+        }
+      ]
+    },
+    {
+      "tipo": "firma",
+      "texto": "Te quiero, Jon"
+    }
+  ]
+}

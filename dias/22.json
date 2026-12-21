@@ -1,0 +1,37 @@
+{
+  "titulo": "El Gordo 🎟️",
+  "bloques": [
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Hoy es 22 de diciembre. Media España está pegada a la tele, con el décimo en la mano, esperando a que los niños de San Ildefonso canten su número."
+    },
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Yo no. Yo ya tengo mi número premiado. Rasca y lo verás 👇"
+    },
+    {
+      "tipo": "rasca",
+      "texto": "🎟️ Nº 14 02 23\n\n14 de febrero de 2023"
+    },
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Ese es mi décimo. Porque, salga lo que salga hoy, a mí el Gordo ya me tocó contigo. Y no lo cambio por todos los millones del bombo."
+    },
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Y como todo premio gordo hay que cantarlo como Dios manda… dale al play 🎤"
+    },
+    {
+      "tipo": "audio",
+      "src": "recursos/22.m4a"
+    },
+    {
+      "tipo": "firma",
+      "texto": "Te quiero, Jon"
+    }
+  ]
+}

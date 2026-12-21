@@ -1,0 +1,60 @@
+{
+  "titulo": "Nochebuena 🎄",
+  "bloques": [
+    {
+      "tipo": "texto",
+      "estilo": "carta",
+      "texto": "Buenos días, cosa guapa. Hoy es Nochebuena, y hoy toca carta."
+    },
+    {
+      "tipo": "sobre",
+      "remite": "Feliz Nochebuena",
+      "bloques": [
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Feliz Nochebuena, mi amor."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Esta noche cada uno cenará con su familia, y seguramente no nos veamos hasta el 31. Pero que sepas que, aunque no estés en mi mesa, vas a estar en mi cabeza toda la cena."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Ya es nuestra cuarta Navidad juntos. Cuatro. Y te confieso una cosa: ya casi no me quedan ideas de regalos originales… así que espero que este calendario haya estado a la altura 😅"
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Qué año, ¿eh? Marrakech, que no nos enamoró, pero que disfrutamos igual porque íbamos los dos. Tenerife, que es un acierto siempre, y Gran Canaria. Y, sobre todo, las cenas de los domingos, que ya son nuestro día: cena, risas… y ese bajón de por la noche, porque empieza la semana y no dormimos juntos hasta el miércoles."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Hace poco vi un reel con el que no podía estar más de acuerdo. Le preguntaban a alguien si lo importante era la meta o el camino. ¿Sabes qué contestó? La compañía. Y tiene toda la razón: Marrakech, Tenerife o una cena de domingo cualquiera… lo que los hace especiales es que estás tú."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Mañana se acaba este calendario. Me ha encantado prepararlo, pensar en ti cada día e imaginarme tu cara a las 7 de la mañana abriendo cada puerta. Gracias por disfrutarlo como lo has hecho."
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Y que conste que esto no se acaba aquí: mañana queda la última puerta. Solo te adelanto que no es nada material 😉"
+        },
+        {
+          "tipo": "texto",
+          "estilo": "carta",
+          "texto": "Ahora, a disfrutar del vermut, que hoy toca. Feliz Nochebuena, cosa guapa."
+        },
+        {
+          "tipo": "firma",
+          "texto": "Te quiero muchísimo, Jon"
+        }
+      ]
+    }
+  ]
+}
